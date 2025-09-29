@@ -1,0 +1,1 @@
+Está rodando localmente porém ele está dando respostas rasas e na maioria das vezes só repete oque você enviou
